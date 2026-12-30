@@ -1,0 +1,37 @@
+{
+  "active_context": [
+    {
+      "order": 3,
+      "path": "_index.md",
+      "tokens": 229,
+      "type": "summary"
+    },
+    {
+      "order": 2,
+      "path": "kanban/_index.md",
+      "tokens": 226,
+      "type": "summary"
+    },
+    {
+      "order": 1,
+      "path": "kanban/environment_bridging_allowlist/_index.md",
+      "tokens": 242,
+      "type": "summary"
+    },
+    {
+      "importance": 50,
+      "path": "kanban/environment_bridging_allowlist/environment_bridging_allowlist.md",
+      "tokens": 495,
+      "type": "context"
+    }
+  ],
+  "generated_at": "2026-11-25T01:03:39.117Z",
+  "lane_tokens": {
+    "contexts": 495,
+    "stubs": 0,
+    "summaries": 697
+  },
+  "source_fingerprint": "7cba054a7cca51cd6ec972e53ea5308df2296561bc2cef2f182e590d970231ad",
+  "total_tokens": 1192,
+  "version": 1
+}
